@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+.venv/
+venv_stable/
+
+# Datasets
+dataset/
+
+# Models
+models/*.h5
+models/*.pt
+models/*.pth
+models/*.ckpt
+
+# Large images
+*.jpg
+*.jpeg
+*.png
+
+# Cache
+__pycache__/
+*.pyc
+
+# System
+.DS_Store
